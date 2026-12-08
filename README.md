@@ -4,25 +4,25 @@
 
 # Felipe Marques
 
-Software engineer working on applied AI and backend, mostly in TypeScript and Python.
+Software Engineer | Applied AI | AI Agents in Production | Full-Stack & AWS
 
-[Portfolio](https://felipersas-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/felipe-marques-a748b9299/)
+[Portfolio](https://felipersas-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/felipemarques-dev/)
 
 ## Experience
 
-**Co-Founder & Software Engineer, FazzLeads** · Jun 2024 – present
+**Mid-Level Full-Stack Developer | AI Agents & Fintech, Keeper** · Jun 2026 – present
 
-Platform for real estate agencies, with 7 paying clients.
+- Architected the company's AI assistant platform with three agents (support, graduation committee and student) across admin panel, web and mobile app, serving more than 5,000 users a month and cutting human support by 60%.
+- Built more than 30 FastAPI tools connecting the agents to balances, sales, installments, tickets and contracts, with OpenAI models, RAG over a versioned knowledge base and prompt injection blocking.
+- Implemented streamed replies across three frontends with a TypeScript kit, so users pay installments, reissue bills and download reports inside the chat.
+- Cut average CPU and memory usage on ECS by 25% through AWS and HTTP client reuse and Granian and Docker tuning.
 
-- Built the AI agent that answers and qualifies WhatsApp leads. It books around 200 property visits a month.
-- Runs on Mastra AI and an in-house MCP server, with RAG on pgvector and handoff to a human attendant.
-- AI-prepared reactivation campaigns, approved by the client, raised the response rate by 62%.
+**Co-Founder & Software Engineer | Agentic AI & Automation, FazzLeads** · Jun 2024 – present
 
-**Mid-level Full-Stack Developer, Keeper** · Jun 2026 – present
-
-- Cut average CPU and memory usage of the ECS containers by 25%.
-- Built batch ticket issuing for the support team, now used for about 700 tickets a month.
-- Integrated the OpenAI API and built RAG over the internal knowledge base in Dify.
+- Shipped a WhatsApp AI agent for 7 paying real estate clients and thousands of leads a month, replying within seconds and booking around 200 property visits a month.
+- Replaced GoHighLevel's native AI, limited to fixed actions, with an architecture on Mastra AI, function calling and an in-house MCP server, keeping the client's CRM.
+- Split the service into function-specific agents with human handoff and versioned prompts with rollback, and implemented RAG with pgvector over property data.
+- Created reactivation campaigns prepared by the AI and approved by the client, raising the response rate by 62%.
 
 ## Projects
 
@@ -33,7 +33,7 @@ Platform for real estate agencies, with 7 paying clients.
 
 ## Stack
 
-- **AI:** LLM agents, RAG, MCP, Mastra AI, OpenAI API, PyTorch, TensorFlow
+- **AI:** LLM agents, RAG, MCP, pgvector, Mastra AI, LangChain, LangGraph, OpenAI API, PyTorch, TensorFlow
 - **Backend:** TypeScript, Python, Go, NestJS, FastAPI, Flask
 - **Data and infra:** PostgreSQL, Redis, RabbitMQ, AWS, Docker
 - **Frontend:** React, Next.js, Angular, React Native
